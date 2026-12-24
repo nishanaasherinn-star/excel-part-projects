@@ -1,22 +1,21 @@
-
 <div align="center">
 
-# 📊 Excel Assignments Portfolio
+# 📊 Excel Part Projects Portfolio
 
 **Data exploration · Data cleaning · Pivot tables and dashboard**
 
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-2F5496?style=for-the-badge)
 
-*Coursework from my Data Analytics training at Route Upskill Academy, Calicut*
+*Part projects from my Data Analytics training at Route Upskill Academy, Calicut*
 
 </div>
 
 ---
 
-## 📁 Assignments at a Glance
+## 📁 Projects at a Glance
 
-| # | Assignment | Focus | File |
+| # | Project | Focus | File |
 |---|------------|-------|------|
 | 1 | Data Exploration | Formulas and functions | [Open](01_Data_Exploration.xlsx) |
 | 2 | Data Cleaning & Transformation | Preparing messy data | [Open](02_Data_Cleaning_Transformation.xlsx) |
